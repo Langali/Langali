@@ -9,7 +9,7 @@ Physics + Computer Engineering dual major at the University of Tennessee. I buil
 **Previously:**
 -  **SLAC National Accelerator Laboratory** (2026) — built the automated cryogenic
   characterization pipeline for a 28nm CMOS ASIC — 1st place, SLAC Ignite Off; 2nd, DOE national finals.
-- **Oak Ridge National Laboratory** (2023–2025) — three summers: adversarial ML (published, Electronic Imaging 2025), image inpainting for microscopy, MACE foundation-model fine-tuning.
+- **Oak Ridge National Laboratory** (2023–2025) — three summers: adversarial ML, image inpainting for microscopy, MACE foundation-model fine-tuning.
 
 *Note: my lab and research code lives in institutional repositories; open-source releases are coming as they're cleared. The public repos below are earlier personal projects.*
 
